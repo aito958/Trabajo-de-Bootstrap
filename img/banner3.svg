@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none">
+  <rect width="1200" height="400" fill="#f4a261"/>
+  <text x="600" y="200" font-family="Arial" font-size="40" fill="#14213d" text-anchor="middle">Envío gratis</text>
+  <text x="600" y="250" font-family="Arial" font-size="24" fill="#14213d" text-anchor="middle">En pedidos superiores a 50 €</text>
+</svg>
